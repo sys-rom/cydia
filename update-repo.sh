@@ -7,14 +7,14 @@ bzip2 -kf Packages
 gzip -kf9 Packages
 {
 cat <<H
-Origin: sys-rom
-Label: sys-rom
+Origin: iPhone Database
+Label: iPhone Database
 Suite: stable
 Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm
 Components: main
-Description: Tweaks by sys-rom
+Description: iPhone Database tweaks
 H
 echo "MD5Sum:"
 for f in Packages Packages.bz2 Packages.gz; do echo " $(md5 -q $f) $(stat -f%z $f) $f"; done

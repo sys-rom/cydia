@@ -1,9 +1,9 @@
 Package: com.sysrom.deviceinfo
 Name: iPhone Database
-Version: 1.0.1
+Version: 1.1.0
 Architecture: iphoneos-arm
-Description: Shows your iPhone's model, board codename (e.g. D63), identifier, chip and serial in Settings.
+Description: Home screen app and Settings page with your iPhone's model, board codename (e.g. N78, D63), identifier, chip and serial, plus a searchable list of every iPhone.
 Maintainer: sys-rom
 Author: sys-rom
 Section: Tweaks
-Depends: firmware (>= 6.0), preferenceloader
+Depends: firmware (>= 6.0), preferenceloader, uikittools

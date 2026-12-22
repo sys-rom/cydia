@@ -1,16 +1,16 @@
 Package: com.sysrom.deviceinfo
-Version: 1.0.1
+Version: 1.1.0
 Architecture: iphoneos-arm
 Maintainer: sys-rom
-Installed-Size: 44
-Depends: firmware (>= 6.0), preferenceloader
-Filename: debs/com.sysrom.deviceinfo_1.0.1_iphoneos-arm.deb
-Size: 7854
-MD5sum: 8801026242d24e5b915b52b7e69d87c1
-SHA1: 2de9533af979b28ca94925758c8afe5783bae753
-SHA256: 832364c3c3f5d4377e1195aec4a83b76a2f2a2eb63ba00c26ee4d2f9e24a256f
+Installed-Size: 128
+Depends: firmware (>= 6.0), preferenceloader, uikittools
+Filename: debs/com.sysrom.deviceinfo_1.1.0_iphoneos-arm.deb
+Size: 19012
+MD5sum: 1b91ec36b000fcc3c711e2af37ebf1bd
+SHA1: 19da7b8a4169c9512d8ffe2fe915c0e2128b5060
+SHA256: 1d1d5f2de6e7d14a1df68fb1e383b482e29503b372dae96e4f3f5e08ace0eae0
 Section: Tweaks
-Description: Shows your iPhone's model, board codename (e.g. D63), identifier, chip and serial in Settings.
+Description: Home screen app and Settings page with your iPhone's model, board codename (e.g. N78, D63), identifier, chip and serial, plus a searchable list of every iPhone.
 Author: sys-rom
 Name: iPhone Database
 

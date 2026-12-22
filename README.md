@@ -4,7 +4,7 @@ Jailbreak tweaks by sys-rom. Each folder is a separate Theos project.
 
 | Tweak | Description |
 |---|---|
-| [DeviceInfo](DeviceInfo) | Adds a **iPhone Database** page to Settings: model, board codename (e.g. `D63AP`), identifier, chip, model number, region, serial and iOS build. iOS 6+, armv7, rootful (Cydia). |
+| [DeviceInfo](DeviceInfo) | Home screen app **iPhone Database** plus a Settings page: model, board codename (e.g. `D63AP`), identifier, chip, model number, region, serial and iOS build. iOS 6+, armv7, rootful (Cydia). |
 
 ## Building
 

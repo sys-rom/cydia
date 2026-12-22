@@ -7,10 +7,10 @@ Architectures: iphoneos-arm
 Components: main
 Description: iPhone Database tweaks
 MD5Sum:
- d34418617a3cbac78dbe07543dcf0bb1 548 Packages
- d089b8dbfe42287dba0fd7350b1820ad 434 Packages.bz2
- f3cf001d94ce21441e819c3ba0de25ec 411 Packages.gz
+ 774aff8ca060b4563fa673df6b7e9c54 552 Packages
+ 79c57b6fba9e2e71a14a34a7ea472c44 436 Packages.bz2
+ 617e4dac77d7e53fb1fd243811ee379c 412 Packages.gz
 SHA256:
- 430fdcd386701820d612b06d0d27638f6419d92eef3114e739ef429db73aae19 548 Packages
- f9b496e0d39d50a0d4d5c92ecbd45b94192432de7a89c1aadd677e16167ad966 434 Packages.bz2
- 7e5e3bb1897e74ab6ece3da952b3c21fce7307e7c0610a007b935c7bb6602ca0 411 Packages.gz
+ 36382bb27a3e0e2c04876d918f96c65144db90aa28472dd266589522f69b119e 552 Packages
+ 7eabe445e257c1fb928d9b1c40ece60753fa1bf71a36b78eaa4b72acb0cb787b 436 Packages.bz2
+ bf070f323936ebac00645f8ccc6f7584e6c16e0f51d3d998a1a2c816978db46c 412 Packages.gz

@@ -8,7 +8,7 @@
 		<key>cell</key><string>PSLinkCell</string>
 		<key>detail</key><string>DIRootListController</string>
 		<key>isController</key><true/>
-		<key>label</key><string>Device Info</string>
+		<key>label</key><string>iPhone Database</string>
 	</dict>
 </dict>
 </plist>

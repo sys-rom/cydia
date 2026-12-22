@@ -1,19 +1,18 @@
-# Tweaks
+# cydia
 
 Jailbreak tweaks by sys-rom. Each folder is a separate Theos project.
 
 | Tweak | Description |
 |---|---|
-| [DeviceInfo](DeviceInfo) | Adds a **Device Info** page to Settings: model, board codename (e.g. `D63AP`), identifier, chip, model number, region, serial and iOS build. iOS 14+, rootless by default. |
+| [DeviceInfo](DeviceInfo) | Adds a **Device Info** page to Settings: model, board codename (e.g. `D63AP`), identifier, chip, model number, region, serial and iOS build. iOS 6+, armv7, rootful (Cydia). |
 
 ## Building
 
-Requires [Theos](https://theos.dev/docs/installation).
+Requires [Theos](https://theos.dev/docs/installation) with the `iPhoneOS10.3.sdk` from [theos/sdks](https://github.com/theos/sdks) (the newest SDK that still targets armv7 and links with current Xcode). Theos does not allow spaces in the project path.
 
 ```bash
 cd DeviceInfo
-make package                         # rootless .deb in packages/
-make package THEOS_PACKAGE_SCHEME=   # rootful .deb
+make package FINALPACKAGE=1    # .deb in packages/
 ```
 
 Device list comes from [iphone-database](https://github.com/sys-rom/iphone-database). Not affiliated with Apple.

@@ -1,6 +1,5 @@
-TARGET := iphone:clang:16.5:14.0
-ARCHS = arm64 arm64e
-THEOS_PACKAGE_SCHEME ?= rootless
+TARGET := iphone:clang:10.3:6.0
+ARCHS = armv7
 
 include $(THEOS)/makefiles/common.mk
 SUBPROJECTS += devinfoprefs

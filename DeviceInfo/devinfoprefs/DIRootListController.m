@@ -1,5 +1,19 @@
-#import <Preferences/PSListController.h>
-#import <Preferences/PSSpecifier.h>
+#import <UIKit/UIKit.h>
+
+// Minimal Preferences.framework declarations (works with old SDKs, iOS 6+)
+typedef enum { PSGroupCell = 0, PSLinkCell = 1, PSTitleValueCell = 4 } PSCellType;
+
+@interface PSSpecifier : NSObject
++ (instancetype)preferenceSpecifierNamed:(NSString *)name target:(id)target set:(SEL)set get:(SEL)get detail:(Class)detail cell:(PSCellType)cell edit:(Class)edit;
++ (instancetype)groupSpecifierWithName:(NSString *)name;
+- (void)setProperty:(id)value forKey:(NSString *)key;
+- (id)propertyForKey:(NSString *)key;
+@end
+
+@interface PSListController : UIViewController {
+	NSArray *_specifiers;
+}
+@end
 #import <sys/sysctl.h>
 #import <dlfcn.h>
 #import "DIDevices.h"

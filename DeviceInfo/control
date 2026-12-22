@@ -1,0 +1,9 @@
+Package: com.sysrom.deviceinfo
+Name: Device Info
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Shows your iPhone's model, board codename (e.g. D63), identifier, chip and serial in Settings.
+Maintainer: sys-rom
+Author: sys-rom
+Section: Tweaks
+Depends: firmware (>= 14.0), preferenceloader

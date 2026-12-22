@@ -16,3 +16,9 @@ make package FINALPACKAGE=1    # .deb in packages/
 ```
 
 Device list comes from [iphone-database](https://github.com/sys-rom/iphone-database). Not affiliated with Apple.
+
+## Cydia source
+
+Add `https://sys-rom.github.io/cydia/` in Cydia (Sources → Edit → Add).
+
+To publish a new package: copy its `.deb` into `debs/`, run `./update-repo.sh`, commit and push.

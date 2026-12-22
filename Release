@@ -1,0 +1,16 @@
+Origin: sys-rom
+Label: sys-rom
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm
+Components: main
+Description: Tweaks by sys-rom
+MD5Sum:
+ d34418617a3cbac78dbe07543dcf0bb1 548 Packages
+ d089b8dbfe42287dba0fd7350b1820ad 434 Packages.bz2
+ b866268e57ad04457c28562e4e8a81cd 411 Packages.gz
+SHA256:
+ 430fdcd386701820d612b06d0d27638f6419d92eef3114e739ef429db73aae19 548 Packages
+ f9b496e0d39d50a0d4d5c92ecbd45b94192432de7a89c1aadd677e16167ad966 434 Packages.bz2
+ 9fb3af67a897ab0c6a8b71667a7cf466297a9b134037cfbc859ae59da2b731a5 411 Packages.gz

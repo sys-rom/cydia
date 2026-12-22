@@ -1,0 +1,16 @@
+Package: com.sysrom.deviceinfo
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: sys-rom
+Installed-Size: 44
+Depends: firmware (>= 6.0), preferenceloader
+Filename: debs/com.sysrom.deviceinfo_1.0.0_iphoneos-arm.deb
+Size: 7824
+MD5sum: 8e5d3f290deec59afdd45a92a32209e0
+SHA1: 55e992b628ca71aeaa9233026c9982fb930d870e
+SHA256: e377742cb05d2912496b50d63cfb2d991175ec56867ef14cfda86ab2cb5beb1a
+Section: Tweaks
+Description: Shows your iPhone's model, board codename (e.g. D63), identifier, chip and serial in Settings.
+Author: sys-rom
+Name: Device Info
+
